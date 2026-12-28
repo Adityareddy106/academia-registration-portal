@@ -1,8 +1,8 @@
 # Compiled files
 *.o
 *.out
-server
-client
+/server
+/client
 *.dSYM/
 
 # Data files (contain stored credentials)
