@@ -1,0 +1,18 @@
+# Compiled files
+*.o
+*.out
+server
+client
+*.dSYM/
+
+# Data files (contain stored credentials)
+data/
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
